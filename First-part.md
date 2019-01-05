@@ -1,4 +1,4 @@
-# ALREADY DONE:
+# THINGS WE HAVE DONE:
 Application interface has been made. <br/>
 Interface contains:
 * graphicsView on which we draw
