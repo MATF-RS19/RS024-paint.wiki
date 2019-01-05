@@ -1,4 +1,4 @@
-# ALREADY DONE:
+# THINGS WE HAVE DONE:
 The interface has been redesigned. <br/>
 New buttons:
 * rotation -> Rotates the graphicsView by 90 degrees.
