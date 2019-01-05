@@ -6,3 +6,7 @@
 * Layers implementation has been changed(map instead of list).
 * Added new functionality for layers(delete layer/s). You can now select and delete layers which you want to delete, and the new layer list will be shown.
 * Fixed some bugs.
+
+<br/>
+We have completed our project with these changes.<br/>
+We hope you like it!
